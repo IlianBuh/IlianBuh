@@ -1,10 +1,6 @@
 <a href="https://www.linkedin.com/in/ilian-buhovets-09b680335/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ilian-dark.svg">
-    <img src="assets/ilian.svg" width="100%" alt="Ilian Buhovets — Software Engineer · Go / DevOps / SRE · LinkedIn QR code">
-  </picture>
+  <img src="assets/ilian-dark.svg" width="100%" alt="Ilian Buhovets — Software Engineer · Go / DevOps / SRE · LinkedIn QR code">
 </a>
-
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ilian-buhovets-09b680335/">LinkedIn</a> ·
