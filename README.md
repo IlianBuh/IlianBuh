@@ -1,35 +1,75 @@
-<h2 align="left">👋 Hi there! I'm Ilian, a passionate Golang developer currently pursuing a Bachelor's degree in Software Engineering. I have a strong interest in backend development, distributed systems, and efficient software solutions.</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IlianBuh&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=IlianBuh&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)  ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-###
+<a href="https://www.linkedin.com/in/ilian-buhovets-09b680335/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ilian-dark.svg">
+    <img src="assets/ilian.svg" width="100%" alt="Ilian Buhovets — Software Engineer · Go / DevOps / SRE · LinkedIn QR code">
+  </picture>
+</a>
 
 
-<br clear="both">
+<p align="center">
+  <a href="https://www.linkedin.com/in/ilian-buhovets-09b680335/">LinkedIn</a> ·
+  <a href="mailto:gorni819@gmail.com">Email</a> ·
+  <a href="https://leetcode.com/u/ilian_buh/">LeetCode</a>
+</p>
 
-<img src="https://raw.githubusercontent.com/IlianBuh/IlianBuh/output/snake.svg" alt="Snake animation" />
+## About me
 
-###
+I build backend services in **Go** and work on **DevOps and SRE**. I’m particularly interested in how distributed systems behave under load and how to keep them reliable.
+
+I deploy services to Kubernetes, automate releases and use metrics, logs and traces to diagnose production issues. I also build web applications with **Angular**, **React** and **TypeScript**.
+
+## Tech stack
+
+### Backend & data
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Go · Python · C |
+| **APIs & protocols** | REST · gRPC · GraphQL · WebSocket · OpenAPI · Protobuf |
+| **Databases** | PostgreSQL · ClickHouse · SQLite |
+| **Messaging** | Apache Kafka · RabbitMQ · NATS JetStream |
+| **Caching** | Redis |
+| **Search** | Elasticsearch · OpenSearch · Meilisearch |
+
+### DevOps & SRE
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Infrastructure** | Linux · Bash · NGINX |
+| **Containers** | Docker · Docker Compose · Kubernetes · Helm |
+| **CI/CD & GitOps** | GitLab CI/CD · Jenkins · Argo CD |
+| **Monitoring** | Prometheus · Grafana |
+| **Logging** | VictoriaLogs · Loki · ELK Stack |
+| **Telemetry** | OpenTelemetry |
+
+### Frontend
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Core** | TypeScript · JavaScript · HTML · CSS |
+| **Angular** | RxJS · NgRx · Angular Material |
+| **React** | Next.js · Redux Toolkit · React Router · React Hook Form |
+| **UI & design** | SCSS · Tailwind CSS · shadcn/ui · MUI · Figma |
+| **Build & test** | Vite · Webpack · Jest |
+
+## Selected projects
+
+**[Post service](https://github.com/IlianBuh/Post-service)**<br>
+The Go service saves each new post and its event in one [PostgreSQL transaction](https://github.com/IlianBuh/Post-service/blob/main/internal/storage/postgres/postgres.go). A [background worker](https://github.com/IlianBuh/Post-service/blob/main/internal/service/event-worker/worker.go) publishes the events to Kafka in batches.
+
+**[GraphQL gateway](https://github.com/IlianBuh/GraphQL)**<br>
+[Go resolvers](https://github.com/IlianBuh/GraphQL/blob/main/internal/graph/schema.resolvers.go) translate sign-up, profile lookup and follow requests into gRPC calls to the [account service](https://github.com/IlianBuh/SSO_Service).
+
+**[SSO service](https://github.com/IlianBuh/SSO_Service)**<br>
+A Go service for account registration, authentication and user profiles over gRPC.
+
+**[Angular client](https://github.com/IlianBuh/Blogs-Front-End)**<br>
+Readers can [search for authors](https://github.com/IlianBuh/Blogs-Front-End/blob/main/src/components/search/users/search-users.component.ts) by username or open an author’s profile directly from a post. The client uses RxJS for API calls and Angular Router for navigation.
 
 <details>
-  <summary>📊 LeetCode stats</summary>
+  <summary>LeetCode stats</summary>
+  <br>
   <a href="https://leetcode.com/u/ilian_buh/">
-    <br/>
-    <picture>
-        <source srcset="https://leetcard.jacoblin.cool/ilian_buh?theme=dark&font=IBM%20Plex%20Serif" media="(prefers-color-scheme: light)">
-        <img src="https://leetcard.jacoblin.cool/ilian_buh?theme=dark&font=IBM%20Plex%20Serif" alt="leet-code-stats">
-    </picture>
+    <img src="https://leetcard.jacoblin.cool/ilian_buh?theme=dark" width="500" alt="Ilian’s LeetCode statistics">
   </a>
 </details>
