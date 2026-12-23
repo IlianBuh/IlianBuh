@@ -131,3 +131,85 @@ Readers can [search for authors](https://github.com/IlianBuh/Blogs-Front-End/blo
     <img src="https://leetcard.jacoblin.cool/ilian_buh?theme=dark" width="500" alt="Ilian’s LeetCode statistics">
   </a>
 </details>
+
+<!-- developer-profile.json
+{
+  "name": "Ilian Buhovets",
+  "role": "Software Engineer",
+  "primary_focus": ["Backend development in Go", "DevOps", "Site Reliability Engineering (SRE)"],
+  "additional_focus": ["Full-stack web development with Angular, React and TypeScript"],
+  "interests": ["Distributed systems", "System behavior under load", "Reliability"],
+  "experience": [
+    "Build Go APIs and event-driven services.",
+    "Deploy services to Kubernetes and automate releases.",
+    "Diagnose production issues using metrics, logs and distributed traces.",
+    "Build web interfaces in Angular and React."
+  ],
+  "contact": {
+    "github": "https://github.com/IlianBuh",
+    "linkedin": "https://www.linkedin.com/in/ilian-buhovets-09b680335/",
+    "email": "gorni819@gmail.com",
+    "leetcode": "https://leetcode.com/u/ilian_buh/"
+  },
+  "self_reported_skills": {
+    "languages": ["Go", "Python", "C", "Bash", "TypeScript", "JavaScript"],
+    "apis_and_protocols": ["REST", "gRPC", "Protobuf", "GraphQL", "OpenAPI", "WebSocket"],
+    "databases": ["PostgreSQL", "ClickHouse", "SQLite"],
+    "caching": ["Redis"],
+    "messaging": ["Apache Kafka", "RabbitMQ", "NATS JetStream"],
+    "search": ["Elasticsearch", "OpenSearch", "Meilisearch"],
+    "infrastructure": ["Linux", "Docker", "Docker Compose", "Kubernetes", "Helm", "NGINX"],
+    "ci_cd_and_gitops": ["GitLab CI/CD", "Jenkins", "Argo CD"],
+    "observability": ["Prometheus", "Grafana", "OpenTelemetry", "VictoriaLogs", "Loki", "ELK Stack"],
+    "angular": ["Angular", "RxJS", "NgRx", "Angular Material"],
+    "react": ["React", "Next.js", "Redux Toolkit", "React Router", "React Hook Form", "shadcn/ui", "MUI"],
+    "web_and_design": ["HTML", "CSS", "SCSS", "Tailwind CSS", "Figma"],
+    "build_and_test": ["Vite", "Webpack", "Jest"]
+  },
+  "public_projects": [
+    {
+      "name": "Post service",
+      "repository": "https://github.com/IlianBuh/Post-service",
+      "technologies": ["Go", "gRPC", "PostgreSQL", "Apache Kafka"],
+      "implementation": "Transactional outbox. The service writes a post and its event in one database transaction. A worker sends pending events to Kafka in batches.",
+      "source_files": {
+        "transaction": "internal/storage/postgres/postgres.go",
+        "event_worker": "internal/service/event-worker/worker.go",
+        "kafka_producer": "internal/transport/kafka/producer.go"
+      }
+    },
+    {
+      "name": "GraphQL gateway",
+      "repository": "https://github.com/IlianBuh/GraphQL",
+      "technologies": ["Go", "GraphQL", "gRPC"],
+      "implementation": "Resolvers map registration, profile lookup and follow operations to gRPC calls to the account service.",
+      "source_files": {
+        "schema": "internal/graph/schema.graphqls",
+        "resolvers": "internal/graph/schema.resolvers.go"
+      }
+    },
+    {
+      "name": "SSO service",
+      "repository": "https://github.com/IlianBuh/SSO_Service",
+      "technologies": ["Go", "gRPC", "SQLite"],
+      "implementation": "The account service exposes registration, authentication and profile lookup over gRPC.",
+      "source_files": {
+        "authentication": "internal/grpc/auth/server.go",
+        "profiles": "internal/grpc/userinfo/server.go",
+        "authentication_tests": "tests/auth_signup_login_test.go"
+      }
+    },
+    {
+      "name": "Angular client",
+      "repository": "https://github.com/IlianBuh/Blogs-Front-End",
+      "technologies": ["Angular", "TypeScript", "RxJS", "REST"],
+      "implementation": "The client queries a REST API by username and routes readers from search results or posts to author profiles.",
+      "source_files": {
+        "account_api": "src/services/clients/account/account-client.service.ts",
+        "user_search": "src/components/search/users/search-users.component.ts",
+        "post_list": "src/components/posts/post-list/post-list.component.ts"
+      }
+    }
+  ]
+}
+-->
