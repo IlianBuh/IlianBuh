@@ -1,66 +1,128 @@
+<p align="center">
 <a href="https://www.linkedin.com/in/ilian-buhovets-09b680335/">
   <img src="assets/ilian-dark.svg" width="100%" alt="Ilian Buhovets — Software Engineer · Go / DevOps / SRE · LinkedIn QR code">
 </a>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ilian-buhovets-09b680335/">LinkedIn</a> ·
-  <a href="mailto:gorni819@gmail.com">Email</a> ·
-  <a href="https://leetcode.com/u/ilian_buh/">LeetCode</a>
 </p>
 
-## About me
+<div align="center">
+
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/ilian-buhovets-09b680335/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gorni819@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-222222?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ilian_buh/)
+
+</div>
+
+## 👨‍💻 About me
 
 I build backend services in **Go** and work on **DevOps and SRE**. I’m particularly interested in how distributed systems behave under load and how to keep them reliable.
 
 I deploy services to Kubernetes, automate releases and use metrics, logs and traces to diagnose production issues. I also build web applications with **Angular**, **React** and **TypeScript**.
 
-## Tech stack
+## 🛠 Tech stack
 
-### Backend & data
+**Backend & APIs**<br>
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-C60086?style=flat-square&logo=graphql&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-85EA2D?style=flat-square&logo=openapiinitiative&logoColor=black)
+![REST](https://img.shields.io/badge/REST-3A536D?style=flat-square)
+![gRPC](https://img.shields.io/badge/gRPC-245C65?style=flat-square)
+![WebSocket](https://img.shields.io/badge/WebSocket-30485C?style=flat-square)
+![Protobuf](https://img.shields.io/badge/Protobuf-375369?style=flat-square)
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | Go · Python · C |
-| **APIs & protocols** | REST · gRPC · GraphQL · WebSocket · OpenAPI · Protobuf |
-| **Databases** | PostgreSQL · ClickHouse · SQLite |
-| **Messaging** | Apache Kafka · RabbitMQ · NATS JetStream |
-| **Caching** | Redis |
-| **Search** | Elasticsearch · OpenSearch · Meilisearch |
+**Databases & caching**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-BE2323?style=flat-square&logo=redis&logoColor=white)
 
-### DevOps & SRE
+**Messaging & search**<br>
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-C74B00?style=flat-square&logo=rabbitmq&logoColor=white)
+![NATS JetStream](https://img.shields.io/badge/NATS%20JetStream-146B9D?style=flat-square&logo=natsdotio&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+![Meilisearch](https://img.shields.io/badge/Meilisearch-BC2069?style=flat-square&logo=meilisearch&logoColor=white)
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Infrastructure** | Linux · Bash · NGINX |
-| **Containers** | Docker · Docker Compose · Kubernetes · Helm |
-| **CI/CD & GitOps** | GitLab CI/CD · Jenkins · Argo CD |
-| **Monitoring** | Prometheus · Grafana |
-| **Logging** | VictoriaLogs · Loki · ELK Stack |
-| **Telemetry** | OpenTelemetry |
+**Infrastructure & containers**<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-32383E?style=flat-square&logo=gnubash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-086DD7?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1658AC?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-008139?style=flat-square&logo=nginx&logoColor=white)
 
-### Frontend
+**CI/CD & GitOps**<br>
+![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-522878?style=flat-square&logo=gitlab&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-B02C26?style=flat-square&logo=jenkins&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-BB482C?style=flat-square&logo=argo&logoColor=white)
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Core** | TypeScript · JavaScript · HTML · CSS |
-| **Angular** | RxJS · NgRx · Angular Material |
-| **React** | Next.js · Redux Toolkit · React Router · React Hook Form |
-| **UI & design** | SCSS · Tailwind CSS · shadcn/ui · MUI · Figma |
-| **Build & test** | Vite · Webpack · Jest |
+**Observability**<br>
+![Prometheus](https://img.shields.io/badge/Prometheus-C73825?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-FF9830?style=flat-square&logo=grafana&logoColor=black)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+![VictoriaLogs](https://img.shields.io/badge/VictoriaLogs-5049A1?style=flat-square&logo=victoriametrics&logoColor=white)
+![Loki](https://img.shields.io/badge/Loki-F3B232?style=flat-square&logo=grafana&logoColor=black)
+![ELK Stack](https://img.shields.io/badge/ELK%20Stack-126374?style=flat-square&logo=elastic&logoColor=white)
 
-## Selected projects
+**Frontend**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-C3002F?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-181818?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-BC176A?style=flat-square&logo=reactivex&logoColor=white)
 
-**[Post service](https://github.com/IlianBuh/Post-service)**<br>
+**State management & UI**<br>
+![NgRx](https://img.shields.io/badge/NgRx-963C9A?style=flat-square&logo=ngrx&logoColor=white)
+![Angular Material](https://img.shields.io/badge/Angular%20Material-B32539?style=flat-square&logo=angular&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-212121?style=flat-square&logo=reactrouter&logoColor=white)
+![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-B62E68?style=flat-square&logo=reacthookform&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-181818?style=flat-square&logo=shadcnui&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-0066CC?style=flat-square&logo=mui&logoColor=white)
+
+**Styling & design**<br>
+![HTML](https://img.shields.io/badge/HTML-D3401E?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-653395?style=flat-square&logo=css&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-A53B72?style=flat-square&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-087EA4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-292929?style=flat-square&logo=figma&logoColor=white)
+
+**Build & test**<br>
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-99425B?style=flat-square&logo=jest&logoColor=white)
+
+## 🚀 Selected projects
+
+### Post service
+
 The Go service saves each new post and its event in one [PostgreSQL transaction](https://github.com/IlianBuh/Post-service/blob/main/internal/storage/postgres/postgres.go). A [background worker](https://github.com/IlianBuh/Post-service/blob/main/internal/service/event-worker/worker.go) publishes the events to Kafka in batches.
 
-**[GraphQL gateway](https://github.com/IlianBuh/GraphQL)**<br>
+[→ View on GitHub](https://github.com/IlianBuh/Post-service)
+
+### GraphQL gateway
+
 [Go resolvers](https://github.com/IlianBuh/GraphQL/blob/main/internal/graph/schema.resolvers.go) translate sign-up, profile lookup and follow requests into gRPC calls to the [account service](https://github.com/IlianBuh/SSO_Service).
 
-**[SSO service](https://github.com/IlianBuh/SSO_Service)**<br>
+[→ View on GitHub](https://github.com/IlianBuh/GraphQL)
+
+### SSO service
+
 A Go service for account registration, authentication and user profiles over gRPC.
 
-**[Angular client](https://github.com/IlianBuh/Blogs-Front-End)**<br>
+[→ View on GitHub](https://github.com/IlianBuh/SSO_Service)
+
+### Angular client
+
 Readers can [search for authors](https://github.com/IlianBuh/Blogs-Front-End/blob/main/src/components/search/users/search-users.component.ts) by username or open an author’s profile directly from a post. The client uses RxJS for API calls and Angular Router for navigation.
+
+[→ View on GitHub](https://github.com/IlianBuh/Blogs-Front-End)
+
+---
 
 <details>
   <summary>LeetCode stats</summary>
